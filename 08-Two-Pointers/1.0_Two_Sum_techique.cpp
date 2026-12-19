@@ -47,3 +47,24 @@ int main(){
     cout << ((twoSum(arr, target)) ? "True" : "False");
     return 0;
 }
+
+
+
+// void oppositeDirectionTemplate(const vector<int>& nums) {
+//     int left = 0;
+//     int right = (int)nums.size() - 1;
+
+//     while (left < right) {
+//         // Calculate or check current state
+//         int current = calculateSomething(nums, left, right);
+
+//         if (/* found answer */) {
+//             // Process and possibly return
+//             return;
+//         } else if (/* need to increase value */) {
+//             left++;
+//         } else {
+//             right--;
+//         }
+//     }
+// }
